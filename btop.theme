@@ -1,0 +1,83 @@
+# Main background, empty for terminal default, need to be empty if you want transparent background
+theme[main_bg]="#040f11"
+
+# Main text color
+theme[main_fg]="#cccdb3"
+
+# Title color for boxes
+theme[title]="#cccdb3"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#8eaab5"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#0f2028"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#cccdb3"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#5f6769"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#cccdb3"
+
+# Background color of the percentage meters
+theme[meter_bg]="#0f2028"
+
+# Misc colors for processes box
+theme[proc_misc]="#83a2a2"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#64808a"
+theme[mem_box]="#6f806d"
+theme[net_box]="#817b60"
+theme[proc_box]="#8eaab5"
+
+# Box divider line and small boxes line color
+theme[div_line]="#5f6769"
+
+# Temperature graph color (Green -> Yellow -> Red)
+theme[temp_start]="#6f806d"
+theme[temp_mid]="#9a927a"
+theme[temp_end]="#817b60"
+
+# CPU graph colors
+theme[cpu_start]="#83a2a2"
+theme[cpu_mid]="#8eaab5"
+theme[cpu_end]="#64808a"
+
+# Mem/Disk free meter
+theme[free_start]="#64808a"
+theme[free_mid]="#8eaab5"
+theme[free_end]="#83a2a2"
+
+# Mem/Disk cached meter
+theme[cached_start]="#8eaab5"
+theme[cached_mid]="#83a2a2"
+theme[cached_end]="#64808a"
+
+# Mem/Disk available meter
+theme[available_start]="#9a927a"
+theme[available_mid]="#817b60"
+theme[available_end]="#817b60"
+
+# Mem/Disk used meter
+theme[used_start]="#6f806d"
+theme[used_mid]="#83a2a2"
+theme[used_end]="#8eaab5"
+
+# Download graph colors
+theme[download_start]="#9a927a"
+theme[download_mid]="#817b60"
+theme[download_end]="#817b60"
+
+# Upload graph colors
+theme[upload_start]="#6f806d"
+theme[upload_mid]="#83a2a2"
+theme[upload_end]="#8eaab5"
+
+# Process box color gradient
+theme[process_start]="#83a2a2"
+theme[process_mid]="#8eaab5"
+theme[process_end]="#64808a"
